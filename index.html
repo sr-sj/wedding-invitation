@@ -143,9 +143,13 @@
       </section>
       <dialog class="gallery-viewer" id="gallery-viewer" aria-label="사진 크게 보기">
         <button class="gallery-viewer-close" id="gallery-viewer-close" type="button" aria-label="사진 닫기">×</button>
-        <button class="gallery-viewer-nav gallery-viewer-prev" id="gallery-viewer-prev" type="button" aria-label="이전 사진">‹</button>
-        <img id="gallery-viewer-image" alt="">
-        <button class="gallery-viewer-nav gallery-viewer-next" id="gallery-viewer-next" type="button" aria-label="다음 사진">›</button>
+        <button class="gallery-viewer-nav gallery-viewer-prev" id="gallery-viewer-prev" type="button" aria-label="이전 사진">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+        </button>
+        <img id="gallery-viewer-image" alt="" draggable="false">
+        <button class="gallery-viewer-nav gallery-viewer-next" id="gallery-viewer-next" type="button" aria-label="다음 사진">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>
+        </button>
         <span class="gallery-viewer-count" id="gallery-viewer-count" aria-live="polite"></span>
       </dialog>
       <section class="section location-section" id="location">

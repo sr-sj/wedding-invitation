@@ -649,6 +649,8 @@ h2,
   border: 0;
   background: transparent;
   touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 .gallery-viewer::backdrop {
@@ -661,6 +663,9 @@ h2,
   max-height: calc(100dvh - 48px);
   object-fit: contain;
   touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
 }
 
 .gallery-viewer-close {
@@ -685,17 +690,21 @@ h2,
   top: 50%;
   z-index: 1;
   display: grid;
-  width: 44px;
-  height: 44px;
+  width: 48px;
+  height: 48px;
   place-items: center;
   border: 0;
   background: transparent;
   color: #ffffff;
-  font: inherit;
-  font-size: 32px;
-  line-height: 1;
   transform: translateY(-50%);
   cursor: pointer;
+}
+
+.gallery-viewer-nav svg {
+  display: block;
+  width: 36px;
+  height: 36px;
+  fill: #ffffff;
 }
 
 .gallery-viewer-prev {
