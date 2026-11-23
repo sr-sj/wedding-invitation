@@ -22,7 +22,13 @@ html {
 
 body {
   margin: 0;
-  background: var(--paper);
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(ellipse at 50% 18%, rgb(255 255 255 / 28%) 0%, transparent 58%),
+    radial-gradient(ellipse at 50% 100%, rgb(169 148 112 / 5%) 0%, transparent 62%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cfilter id='fiber'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.018 .38' numOctaves='3' seed='17' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23fiber)' opacity='.035'/%3E%3C/svg%3E");
+  background-repeat: no-repeat, no-repeat, repeat;
+  background-size: 100% 100%, 100% 100%, 220px 220px;
   color: var(--ink);
   font-family: var(--serif);
   font-weight: 300;
@@ -329,7 +335,7 @@ h2,
 
 .invitation {
   padding-top: 91px;
-  background: #fcfaf6;
+  background: transparent;
 }
 
 .flower-mark {
@@ -395,7 +401,7 @@ h2,
 }
 
 .date-section {
-  background: var(--paper);
+  background: transparent;
 }
 
 .date-summary {
@@ -582,7 +588,7 @@ h2,
 }
 
 .gallery-section {
-  background: #fcfaf6;
+  background: transparent;
 }
 
 .section-note {
@@ -712,7 +718,7 @@ h2,
 
 .location-section {
   padding-bottom: 100px;
-  background: var(--paper);
+  background: transparent;
 }
 
 .location-date {
@@ -1110,7 +1116,7 @@ h2,
 
 /* 정갈한 마음 전하실 곳 (Foldable Envelope UI) */
 .account-section {
-  background: #fbf9f5;
+  background: transparent;
 }
 
 .account-intro {
@@ -1307,7 +1313,7 @@ h2,
 
 /* 호텔 웨딩 스타일 안내사항 섹션 */
 .info-section {
-  background: var(--paper);
+  background: transparent;
 }
 
 .info-container {
