@@ -1500,6 +1500,13 @@ h2,
     min-height: 800px;
   }
 
+  .hero-photo {
+    right: auto;
+    left: 50%;
+    width: min(100%, 800px);
+    transform: translateX(-50%);
+  }
+
   .section {
     padding-top: 108px;
     padding-bottom: 108px;
